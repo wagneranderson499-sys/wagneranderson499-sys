@@ -24,9 +24,9 @@ Java 21, Spring Boot, PostgreSQL, React, TypeScript, Mercado Pago
 
 <a href="https://financecontrol-5bg3.onrender.com/home.html"><img src="assets/financecontrol.png" alt="Painel de gastos e gráfico por categoria do FinanceControl" width="100%"></a>
 
-Controle financeiro pessoal com lançamentos por mês, gráfico por categoria e exportação em CSV. Tem cadastro com verificação por e-mail e recuperação de senha.
+Controle financeiro pessoal com lançamentos por mês, gráfico por categoria e exportação em CSV. Tem cadastro, login e recuperação de senha por código enviado ao e-mail.
 
-Java 17, Spring Boot, Spring Security, JavaScript, Tailwind CSS
+Java 21, Spring Boot, Spring Security, JavaScript, Tailwind CSS
 
 [Abrir o site](https://financecontrol-5bg3.onrender.com/home.html) · [Ver o código](https://github.com/wagneranderson499-sys/fullStackProjetoSistema)
 
