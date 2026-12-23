@@ -1,4 +1,4 @@
-<img src="assets/capa.png" alt="Anderson Wagner, desenvolvimento web e mobile, com telas dos projetos ao lado" width="100%">
+<img src="assets/capa-anderson.png" alt="Anderson Wagner, desenvolvimento web e mobile, com telas dos projetos ao lado" width="100%">
 
 Sou estudante de Análise e Desenvolvimento de Sistemas e construo sistemas completos: tela, regras, banco de dados e publicação. Boa parte deles nasceu de necessidades reais de negócios de São Caetano de Odivelas, no Pará, como uma academia e uma barbearia.
 
@@ -22,13 +22,13 @@ Java 21, Spring Boot, PostgreSQL, React, TypeScript, Mercado Pago
 
 ### FinanceControl
 
-<a href="https://financecontrol-5bg3.onrender.com/home.html"><img src="assets/financecontrol.png" alt="Painel de gastos e gráfico por categoria do FinanceControl" width="100%"></a>
+<a href="https://financecontrol-5bg3.onrender.com/index.html?demo"><img src="assets/financecontrol-painel.png" alt="Painel do mês e relatórios do FinanceControl" width="100%"></a>
 
-Controle financeiro pessoal com lançamentos por mês, gráfico por categoria e exportação em CSV. Tem cadastro, login e recuperação de senha por código enviado ao e-mail.
+Controle financeiro pessoal com receitas, despesas, limites por categoria, gráficos e relatório do mês em PDF. A demonstração abre sem criar conta.
 
-Java 21, Spring Boot, Spring Security, JavaScript, Tailwind CSS
+Java 21, Spring Boot, Spring Security, PostgreSQL, JavaScript
 
-[Abrir o site](https://financecontrol-5bg3.onrender.com/home.html) · [Ver o código](https://github.com/wagneranderson499-sys/fullStackProjetoSistema)
+[Ver a demonstração](https://financecontrol-5bg3.onrender.com/index.html?demo) · [Ver o código](https://github.com/wagneranderson499-sys/fullStackProjetoSistema)
 
 ## Outros projetos
 
