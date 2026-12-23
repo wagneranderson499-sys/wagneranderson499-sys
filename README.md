@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Wagner Anderson, desenvolvimento web e mobile, com telas dos projetos ao lado" width="100%">
+<img src="assets/capa.png" alt="Anderson Wagner, desenvolvimento web e mobile, com telas dos projetos ao lado" width="100%">
 
 Sou estudante de Análise e Desenvolvimento de Sistemas e construo sistemas completos: tela, regras, banco de dados e publicação. Boa parte deles nasceu de necessidades reais de negócios de São Caetano de Odivelas, no Pará, como uma academia e uma barbearia.
 
