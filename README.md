@@ -18,7 +18,7 @@ Site da academia, portal do aluno e painel administrativo. O aluno se matricula,
 
 Java 21, Spring Boot, PostgreSQL, React, TypeScript, Mercado Pago
 
-[Abrir o site](https://imperio-fitnes.onrender.com) · [Ver o código](https://github.com/wagneranderson499-sys/Imperio_Fitnes/tree/integracao-sistema-completo)
+[Abrir o site](https://imperio-fitnes.onrender.com) · [Ver o código](https://github.com/wagneranderson499-sys/Imperio_Fitnes)
 
 ### FinanceControl
 
